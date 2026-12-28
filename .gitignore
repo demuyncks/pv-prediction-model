@@ -27,3 +27,6 @@ venv/
 
 # Editor
 .vscode/
+
+# Personal notes
+docs/*
