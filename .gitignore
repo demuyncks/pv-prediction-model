@@ -30,3 +30,6 @@ venv/
 
 # Personal notes
 docs/*
+
+# Trained models
+models/

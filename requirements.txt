@@ -5,6 +5,13 @@ pandas==3.0.5
 numpy==2.5.0
 pyarrow==25.0.0
 
+# ML
+scikit-learn==1.10.0
+xgboost==3.5.0
+
+# DL
+torch==2.16.0
+
 # Open-Meteo API
 openmeteo-requests==1.7.5
 openmeteo-sdk==1.27.2
